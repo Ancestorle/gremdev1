@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awabat Executive Hotel | Luxury & Comfort in Sagamu</title>
+    <meta name="description" content="Experience premium hospitality at Awabat Executive Hotel, Sagamu. Luxurious rooms, 24/7 service, and event halls.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+      /* Variables */
+:root {
+    --primary: #D4AF37; /* Gold */
+    --dark: #121212; /* Sexy Dark */
+    --light: #F8F9FA;
+    --grey: #222222;
+    --transition: all 0.4s ease;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section {
+    padding: 100px 0;
+}
+
+.bg-dark {
+    background: var(--dark);
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 20px 0;
+    transition: var(--transition);
+    background: transparent;
+}
+
+.navbar.scrolled {
+    background: rgba(18, 18, 18, 0.95);
+    padding: 15px 0;
+    border-bottom: 1px solid var(--primary);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--primary);
+    font-weight: 300;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: var(--transition);
+}
+
+.nav-links li a:hover {
+    color: var(--primary);
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+/* Buttons */
+.btn {
+    padding: 15px 35px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    display: inline-block;
+    transition: var(--transition);
+    border-radius: 0;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--dark);
+    border: 1px solid var(--primary);
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background: transparent;
+    color: var(--primary);
+}
+
+.btn-outline {
+    border: 1px solid white;
+    color: white;
+    margin-left: 15px;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--dark);
+}
+
+/* About Section */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.subtitle {
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.9rem;
+}
+
+.about-text h2 {
+    font-size: 2.5rem;
+    margin: 15px 0;
+}
+
+.about-image img {
+    width: 100%;
+    box-shadow: 20px 20px 0px var(--primary);
+}
+
+/* Rooms Card */
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+}
+
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.room-card {
+    background: white;
+    border: 1px solid #eee;
+    transition: var(--transition);
+}
+
+.room-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.room-img img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.room-info {
+    padding: 25px;
+}
+
+.room-info h3 {
+    margin-bottom: 10px;
+}
+
+.btn-text {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+/* Amenities */
+.amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    text-align: center;
+}
+
+.amenity-item i {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+/* Gallery */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: var(--transition);
+}
+
+.gallery-grid img:hover {
+    filter: grayscale(0%);
+}
+
+/* Contact */
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+}
+
+.contact-info i {
+    color: var(--primary);
+    margin-right: 10px;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    font-family: inherit;
+}
+
+/* Footer */
+footer {
+    background: var(--dark);
+    color: white;
+    padding: 50px 0;
+    text-align: center;
+    border-top: 1px solid #333;
+}
+
+.socials {
+    margin-top: 20px;
+}
+
+.socials a {
+    color: white;
+    font-size: 1.5rem;
+    margin: 0 15px;
+    transition: var(--transition);
+}
+
+.socials a:hover {
+    color: var(--primary);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+    .hero-content h1 { font-size: 2.5rem; }
+    .about-grid, .room-grid, .amenities-grid, .contact-container {
+        grid-template-columns: 1fr;
+    }
+    .btn-outline { margin-left: 0; margin-top: 10px; }
+}
+
+/* Scroll Animations */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.scroll-reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">AWABAT<span>EXECUTIVE</span>     <br>  HOTEL</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#amenities">Amenities</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('Root.jpg');">
+        <div class="hero-content">
+            <h1 class="reveal">Refined Luxury. <br>Unmatched Comfort.</h1>
+            <p class="reveal">Experience the gold standard of hospitality in the heart of Sagamu.</p>
+            <div class="hero-btns reveal">
+                <a href="https://wa.me/2348033905468" class="btn btn-primary">Call Now</a>
+                <a href="#rooms" class="btn btn-outline">Explore Rooms</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text scroll-reveal">
+                    <span class="subtitle">Our Story</span>
+                    <h2>A Haven of Professionalism</h2>
+                    <p>Located at No 5 Abdul Abayomi St, Awabat Executive Hotel is more than just a place to stay—it's a lifestyle. We cater to business travelers and tourists who demand excellence, offering a seamless blend of modern sophistication and traditional Nigerian warmth.</p>
+                    <p>Our commitment to security, comfort, and premium service makes us the preferred choice for event organizers and executives.</p>
+                </div>
+                <div class="about-image scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hotel Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Accommodations</h2>
+                <p>Designed for rest. Engineered for luxury.</p>
+            </div>
+            <div class="room-grid">
+                <!-- Room 1 -->
+                <div class="room-card scroll-reveal">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Executive Room">
+                    </div>
+                    <div class="room-info">
+                        <h3>Executive Suite</h3>
+                        <p>King-sized comfort with premium upholstery and workspace.</p>
+                        <a href="tel:08033905468" class="btn-text">Book Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Room 2 -->
+                <div class="room-card scroll-reveal">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Deluxe Room">
+                    </div>
+                    <div class="room-info">
+                        <h3>Deluxe Room</h3>
+                        <p>Modern aesthetics combined with essential luxury for the traveler.</p>
+                        <a href="tel:08033905468" class="btn-text">Book Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Room 3 -->
+                <div class="room-card scroll-reveal">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Standard Room">
+                    </div>
+                    <div class="room-info">
+                        <h3>Royal Penthouse</h3>
+                        <p>The peak of privacy and luxury for high-profile guests.</p>
+                        <a href="tel:08033905468" class="btn-text">Book Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities -->
+    <section id="amenities" class="amenities section bg-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="text-white">Premium Amenities</h2>
+            </div>
+            <div class="amenities-grid">
+                <div class="amenity-item scroll-reveal">
+                    <i class="fas fa-wifi"></i>
+                    <h3>High-Speed Wi-Fi</h3>
+                </div>
+                <div class="amenity-item scroll-reveal">
+                    <i class="fas fa-shield-halved"></i>
+                    <h3>24/7 Security</h3>
+                </div>
+                <div class="amenity-item scroll-reveal">
+                    <i class="fas fa-car"></i>
+                    <h3>Secure Parking</h3>
+                </div>
+                <div class="amenity-item scroll-reveal">
+                    <i class="fas fa-glass-cheers"></i>
+                    <h3>Event Hall</h3>
+                </div>
+                <div class="amenity-item scroll-reveal">
+                    <i class="fas fa-concierge-bell"></i>
+                    <h3>Room Service</h3>
+                </div>
+                <div class="amenity-item scroll-reveal">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Constant Power</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Gallery</h2>
+            </div>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery 1" class="scroll-reveal">
+                <img src="Bed.jpg" alt="Gallery 2" class="scroll-reveal">
+                <img src="Wall.jpg" alt="Gallery 2" class="scroll-reveal">
+                <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery 4" class="scroll-reveal">
+                <img src="Palm.jpg" alt="Gallery 2" class="scroll-reveal">
+                <img src="Sit.jpg" alt="Gallery 2" class="scroll-reveal">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info scroll-reveal">
+                    <h2>Get In Touch</h2>
+                    <p><i class="fas fa-map-marker-alt"></i> No 5 Abdul Abayomi St, Sagamu, Ogun State.</p>
+                    <p><i class="fas fa-phone"></i> +234803 390 5468</p>
+                    <p><i class="fas fa-envelope"></i> info@awabatexecutive.com</p>
+                    
+                    <div class="map-container">
+                        <!-- Embedded Google Map -->
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.2!2d3.59!3d6.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bc4!2sSagamu!5e0!3m2!1sen!2sng!4v1600000000000" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+                <div class="contact-form scroll-reveal">
+                    <form>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea rows="5" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn-primary">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Awabat Executive Hotel. All Rights Reserved.</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+      // Change navbar background on scroll
+window.addEventListener('scroll', () => {
+    const navbar = document.querySelector('.navbar');
+    if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+    } else {
+        navbar.classList.remove('scrolled');
+    }
+});
+
+// Scroll Reveal Animation
+const revealOnScroll = () => {
+    const reveals = document.querySelectorAll('.scroll-reveal');
+    reveals.forEach(el => {
+        const windowHeight = window.innerHeight;
+        const revealTop = el.getBoundingClientRect().top;
+        const revealPoint = 150;
+
+        if (revealTop < windowHeight - revealPoint) {
+            el.classList.add('active');
+        }
+    });
+};
+
+window.addEventListener('scroll', revealOnScroll);
+
+// Simple Burger Menu for Mobile
+const burger = document.querySelector('.burger');
+const nav = document.querySelector('.nav-links');
+
+if(burger) {
+    burger.addEventListener('click', () => {
+        nav.classList.toggle('nav-active');
+        burger.classList.toggle('toggle');
+    });
+}
+
+// Initial check for animations on load
+revealOnScroll();
+    </script>
+</body>
+</html>
